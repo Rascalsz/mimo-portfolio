@@ -1,0 +1,8 @@
+[build]
+  publish = "frontend"
+
+[[redirects]]
+  from = "/api/*"
+  to = "https://mimo-portfolio-api.onrender.com/api/:splat"
+  status = 200
+  force = true

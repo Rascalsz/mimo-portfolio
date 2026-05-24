@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>mimo-portfolio — Cross-Chain Portfolio Optimizer</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>🚀 mimo-portfolio</h1>
+    <p class="subtitle">AI-Powered Cross-Chain Portfolio Optimizer &amp; Auto-Rebalancer</p>
+    <p class="powered">Powered by <strong>MiMo v2.5 Pro</strong></p>
+  </header>
+
+  <main id="app">
+    <!-- Wallet Input -->
+    <section class="card" id="wallet-section">
+      <h2>🔗 Connect Wallet</h2>
+      <div class="input-row">
+        <input id="wallet-input" type="text" placeholder="0x…" spellcheck="false" />
+        <button id="btn-analyze" class="primary">Analyze Portfolio</button>
+      </div>
+      <p id="wallet-status" class="status"></p>
+    </section>
+
+    <!-- Risk Profile -->
+    <section class="card" id="profile-section">
+      <h2>⚖️ Risk Profile</h2>
+      <div class="toggle-group">
+        <button class="toggle active" data-value="balanced">Balanced</button>
+        <button class="toggle" data-value="conservative">Conservative</button>
+        <button class="toggle" data-value="aggressive">Aggressive</button>
+      </div>
+    </section>
+
+    <!-- Portfolio Allocation -->
+    <section class="card" id="allocation-section">
+      <h2>📊 Current Allocation</h2>
+      <div id="allocation-chart" class="chart-area"></div>
+      <div id="allocation-table"></div>
+    </section>
+
+    <!-- Yield Opportunities -->
+    <section class="card" id="yields-section">
+      <h2>🌾 Yield Opportunities</h2>
+      <button id="btn-yields" class="secondary">Fetch Best Yields</button>
+      <div id="yields-list" class="list-area"></div>
+    </section>
+
+    <!-- Rebalance Suggestions -->
+    <section class="card" id="rebalance-section">
+      <h2>🔄 Rebalance Suggestions</h2>
+      <button id="btn-rebalance" class="secondary">Generate Rebalance Plan</button>
+      <div id="rebalance-plan" class="list-area"></div>
+    </section>
+
+    <!-- Performance -->
+    <section class="card" id="performance-section">
+      <h2>📈 Performance Report</h2>
+      <button id="btn-performance" class="secondary">Analyze Performance</button>
+      <div id="performance-report" class="list-area"></div>
+    </section>
+
+    <!-- Token Stats -->
+    <section class="card" id="stats-section">
+      <h2>🔧 Token Usage</h2>
+      <button id="btn-stats" class="secondary">Refresh Stats</button>
+      <div id="token-stats"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>mimo-portfolio &copy; 2026 — MIT License</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
